@@ -1,0 +1,115 @@
+﻿
+> @figma/my-make-file@0.0.1 build
+> vite build
+
+[36mvite v6.3.5 [32mbuilding for production...[36m[39m
+transforming...
+[32mÔ£ô[39m 21 modules transformed.
+node.exe : 
+[31mÔ£ù[39m Build 
+failed in 1.13s
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([31mÔ£ù[   
+ 39m Build failed     
+in 1.13s:String)     
+[], RemoteExcepti    
+on
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+[31merror during 
+build:
+[31m[vite]: Rollup 
+failed to resolve 
+import "figma:asset/b9
+244c4cb8554dd30fba2d49
+5e00798b4d0b0bf8.png" 
+from "C:/Users/DELL - 
+USER/Desktop/Groth/src
+/app/components/Sideba
+r.tsx".
+This is most likely 
+unintended because it 
+can break your 
+application at 
+runtime.
+If you do want to 
+externalize this 
+module explicitly add 
+it to
+`build.rollupOptions.e
+xternal`[31m
+    at viteLog (file:/
+//C:/Users/DELL%20-%20
+USER/Desktop/Groth/nod
+e_modules/vite/dist/no
+de/chunks/dep-DBxKXgDP
+.js:46345:15)
+    at file:///C:/User
+s/DELL%20-%20USER/Desk
+top/Groth/node_modules
+/vite/dist/node/chunks
+/dep-DBxKXgDP.js:46403
+:18
+    at onwarn (file://
+/C:/Users/DELL%20-%20U
+SER/Desktop/Groth/node
+_modules/@vitejs/plugi
+n-react/dist/index.js:
+90:7)
+    at file:///C:/User
+s/DELL%20-%20USER/Desk
+top/Groth/node_modules
+/vite/dist/node/chunks
+/dep-DBxKXgDP.js:46401
+:7
+    at onRollupLog (fi
+le:///C:/Users/DELL%20
+-%20USER/Desktop/Groth
+/node_modules/vite/dis
+t/node/chunks/dep-DBxK
+XgDP.js:46393:5)
+    at onLog (file:///
+C:/Users/DELL%20-%20US
+ER/Desktop/Groth/node_
+modules/vite/dist/node
+/chunks/dep-DBxKXgDP.j
+s:46043:7)
+    at file:///C:/User
+s/DELL%20-%20USER/Desk
+top/Groth/node_modules
+/rollup/dist/es/shared
+/node-entry.js:20958:3
+2
+    at Object.logger 
+[as onLog] (file:///C:
+/Users/DELL%20-%20USER
+/Desktop/Groth/node_mo
+dules/rollup/dist/es/s
+hared/node-entry.js:22
+945:9)
+    at ModuleLoader.ha
+ndleInvalidResolvedId 
+(file:///C:/Users/DELL
+%20-%20USER/Desktop/Gr
+oth/node_modules/rollu
+p/dist/es/shared/node-
+entry.js:21689:26)
+    at file:///C:/User
+s/DELL%20-%20USER/Desk
+top/Groth/node_modules
+/rollup/dist/es/shared
+/node-entry.js:21647:2
+6[39m

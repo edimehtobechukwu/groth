@@ -1,9 +1,9 @@
-import imgImageCatskillsResidence from "figma:asset/007d4d935ab072e0db3d3c253ac834869b7efd8b.png";
-import imgImageChebeagueIslandRetreat from "figma:asset/0b7f033fb21dd8ee9e26a8255b80ba7c0205ccf4.png";
-import imgImageApartamentoEnricGranados from "figma:asset/45b9b1b24c663760eb122b2644334d3335460585.png";
-import imgImageCorners from "figma:asset/3ab3a234ca51bd8dbd6e88fd5b85caca7260e46d.png";
-import imgImageErnestos from "figma:asset/72612002f046e97b88e23920aec812848ba588bb.png";
-import imgImageDonna from "figma:asset/5c9ebaa47c213e58a47c10f0cb38c4f5a5ca3d6e.png";
+const imgImageCatskillsResidence = "https://placehold.co/600x400/orange/white?text=Catskills";
+const imgImageChebeagueIslandRetreat = "https://placehold.co/600x400/orange/white?text=Chebeague";
+const imgImageApartamentoEnricGranados = "https://placehold.co/600x400/orange/white?text=Apartamento";
+const imgImageCorners = "https://placehold.co/600x400/orange/white?text=Corners";
+const imgImageErnestos = "https://placehold.co/600x400/orange/white?text=Ernestos";
+const imgImageDonna = "https://placehold.co/600x400/orange/white?text=Donna";
 import svgPaths from "../imports/svg-imvbolf7bk";
 
 export const projects = [
