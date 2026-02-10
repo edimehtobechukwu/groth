@@ -190,35 +190,44 @@ function Heading() {
 
 function CubeDiagram() {
   return (
-    <div className="h-[187.397px] overflow-clip relative shrink-0 w-full" data-name="CubeDiagram">
-      <div className="-translate-x-1/2 absolute bottom-[15%] left-1/2 top-[20%] w-[112.438px]" data-name="Vector">
-        <div className="absolute inset-[-1.29%_-1.25%]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 115.249 124.951">
-            <path d={svgPaths.p26766500} id="Vector" stroke="var(--stroke-0, black)" strokeWidth="2.81096" />
-          </svg>
-        </div>
-      </div>
-      <div className="-translate-x-1/2 absolute bottom-[30%] left-[calc(50%+28.11px)] top-[20%] w-[56.219px]" data-name="Vector">
-        <div className="absolute inset-[0_-1.39%_-1.25%_-2.5%]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 58.4043 94.8681">
-            <path d={svgPaths.p25c4f740} id="Vector" stroke="var(--stroke-0, black)" strokeWidth="2.81096" />
-          </svg>
-        </div>
-      </div>
-      <div className="-translate-x-1/2 absolute bottom-1/2 left-[calc(50%-28.11px)] top-[35%] w-[56.219px]" data-name="Vector">
-        <div className="absolute inset-[-4.47%_-1.12%]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 57.4763 30.6238">
-            <path d={svgPaths.p21e3f000} id="Vector" stroke="var(--stroke-0, black)" strokeWidth="2.81096" />
-          </svg>
-        </div>
-      </div>
-      <div className="-translate-x-1/2 absolute bottom-[40%] left-1/2 top-[40%] w-[37.479px]" data-name="Vector">
-        <div className="absolute inset-[-3.75%]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 40.2904 40.2904">
-            <path d={svgPaths.pb47b180} id="Vector" stroke="var(--stroke-0, black)" strokeDasharray="3.75 3.75" strokeWidth="2.81096" />
-          </svg>
-        </div>
-      </div>
+    <div className="h-full w-full relative shrink-0" data-name="CubeDiagram">
+      <svg
+        className="size-full"
+        viewBox="0 0 271 271"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <mask id="path-1-inside-1_10_2883" fill="white">
+          <path d="M47.3464 0L270.093 47.3464L222.747 270.093L2.10342e-05 222.747L47.3464 0Z" />
+        </mask>
+        <path
+          d="M47.3464 0L47.5543 -0.978148L46.5761 -1.18606L46.3682 -0.207912L47.3464 0ZM270.093 47.3464L271.072 47.5543L271.28 46.5761L270.301 46.3682L270.093 47.3464ZM222.747 270.093L222.539 271.072L223.517 271.28L223.725 270.301L222.747 270.093ZM2.10342e-05 222.747L-0.978127 222.539L-1.18604 223.517L-0.207891 223.725L2.10342e-05 222.747ZM47.3464 0L47.1385 0.978148L269.886 48.3245L270.093 47.3464L270.301 46.3682L47.5543 -0.978148L47.3464 0ZM270.093 47.3464L269.115 47.1384L221.769 269.886L222.747 270.093L223.725 270.301L271.072 47.5543L270.093 47.3464ZM222.747 270.093L222.955 269.115L0.207933 221.769L2.10342e-05 222.747L-0.207891 223.725L222.539 271.072L222.747 270.093ZM2.10342e-05 222.747L0.978169 222.955L48.3245 0.207912L47.3464 0L46.3682 -0.207912L-0.978127 222.539L2.10342e-05 222.747Z"
+          fill="black"
+          fillOpacity="0.2"
+          mask="url(#path-1-inside-1_10_2883)"
+        />
+        <path
+          d="M146.735 80.056L195.882 119.24L182.245 183.396L121.41 199.203L72.2636 160.019L85.9003 95.8627L146.735 80.056Z"
+          stroke="black"
+          strokeWidth="2.81096"
+        />
+        <path
+          d="M146.735 80.056L135.047 135.047L182.245 183.396"
+          stroke="black"
+          strokeWidth="2.81096"
+        />
+        <path
+          d="M135.047 135.047L85.9003 95.8627"
+          stroke="black"
+          strokeWidth="2.81096"
+        />
+        <path
+          d="M131.151 153.377C141.274 155.529 151.225 149.066 153.377 138.943C155.529 128.819 149.066 118.868 138.943 116.716C128.819 114.565 118.868 121.027 116.717 131.151C114.565 141.274 121.027 151.225 131.151 153.377Z"
+          stroke="black"
+          strokeWidth="2.81096"
+          strokeDasharray="3.75 3.75"
+        />
+      </svg>
     </div>
   );
 }
