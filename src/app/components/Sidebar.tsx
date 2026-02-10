@@ -1,10 +1,10 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-const imgImageResearch = "https://placehold.co/400x500/orange/white?text=Research";
-const imgHoneycombPattern = "https://placehold.co/400x500/orange/white?text=Pattern";
-const imgRectangle = "https://placehold.co/400x500/orange/white?text=Lab";
-const imgSidebarFeature = "https://placehold.co/400x500/orange/white?text=Feature";
+import imgImageResearch from "../../assets/b9244c4cb8554dd30fba2d495e00798b4d0b0bf8.png";
+import imgHoneycombPattern from "../../assets/ece298d0ec2c16f10310d45724b276a6035cb503.png";
+import imgRectangle from "../../assets/eade9bc5fd80a08eaf575d89b4dc0cece08ba994.png";
+import imgSidebarFeature from "../../assets/850440be86ba8d6ba3c2c4e1c62077c641b388c9.png";
 
 export const Sidebar = () => (
     <div className="bg-[#C65D32] text-[#1a1a1a] h-full flex flex-col p-8 overflow-y-auto">

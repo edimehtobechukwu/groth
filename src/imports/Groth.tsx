@@ -1,13 +1,13 @@
 import svgPaths from "./svg-imvbolf7bk";
-const imgImageResearch = "https://placehold.co/600x400/orange/white?text=Research";
-const imgHoneycombPattern = "https://placehold.co/600x400/orange/white?text=Pattern";
-const imgRectangle = "https://placehold.co/600x400/orange/white?text=Rectangle";
-const imgImageCatskillsResidence = "https://placehold.co/600x400/orange/white?text=Catskills";
-const imgImageChebeagueIslandRetreat = "https://placehold.co/600x400/orange/white?text=Chebeague";
-const imgImageApartamentoEnricGranados = "https://placehold.co/600x400/orange/white?text=Apartamento";
-const imgImageCorners = "https://placehold.co/600x400/orange/white?text=Corners";
-const imgImageErnestos = "https://placehold.co/600x400/orange/white?text=Ernestos";
-const imgImageDonna = "https://placehold.co/600x400/orange/white?text=Donna";
+import imgImageResearch from "../assets/b9244c4cb8554dd30fba2d495e00798b4d0b0bf8.png";
+import imgHoneycombPattern from "../assets/ece298d0ec2c16f10310d45724b276a6035cb503.png";
+import imgRectangle from "../assets/eade9bc5fd80a08eaf575d89b4dc0cece08ba994.png";
+import imgImageCatskillsResidence from "../assets/007d4d935ab072e0db3d3c253ac834869b7efd8b.png";
+import imgImageChebeagueIslandRetreat from "../assets/0b7f033fb21dd8ee9e26a8255b80ba7c0205ccf4.png";
+import imgImageApartamentoEnricGranados from "../assets/45b9b1b24c663760eb122b2644334d3335460585.png";
+import imgImageCorners from "../assets/3ab3a234ca51bd8dbd6e88fd5b85caca7260e46d.png";
+import imgImageErnestos from "../assets/72612002f046e97b88e23920aec812848ba588bb.png";
+import imgImageDonna from "../assets/5c9ebaa47c213e58a47c10f0cb38c4f5a5ca3d6e.png";
 
 function Container1() {
   return <div className="absolute bg-black left-[24px] size-[16px] top-[24px]" data-name="Container" />;
